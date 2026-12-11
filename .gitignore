@@ -1,0 +1,35 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.env.local
+
+# Database
+*.sqlite3
+*.sqlite3-journal
+
+# Logs
+*.log
+
+# Backups
+backup_*.sqlite3
+bot_backups/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding UTF8 .gitignore
